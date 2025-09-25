@@ -1,1 +1,2 @@
-My learn_git screenshots 
+This is the fourth file created as part of the Learn Git Checkpoint.
+It was added to practice staging and committing files in Git.
