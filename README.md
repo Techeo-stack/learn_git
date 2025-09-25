@@ -10,7 +10,7 @@ Additionally, I included **three full screenshots** that show the overall proces
 
 ---
 
-## 📝 What I Did
+## What I Did
 
 I carefully followed the instructions below and documented each step with screenshots:
 
@@ -82,7 +82,7 @@ In addition to the step-by-step screenshots, I also included three **full screen
 
 ---
 
-## 📂 Deliverables
+## Deliverables
 
 - **Step-by-step screenshots** for each instruction (included in this repository).
 - **Three full screenshots** showing the entire process.
@@ -90,7 +90,7 @@ In addition to the step-by-step screenshots, I also included three **full screen
 
 ---
 
-## ✅ Learning Outcome
+## Learning Outcome
 
 By completing this assignment, I learned how to:
 
